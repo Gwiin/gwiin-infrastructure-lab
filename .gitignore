@@ -1,0 +1,21 @@
+# OS and editor files
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Packet Tracer temporary and backup files
+*.pkt.bak
+*.pkt~
+
+# Secrets and local-only settings
+.env
+.env.*
+!.env.example
+secrets/
+
+# Large captures or exports kept outside Git unless intentionally added
+*.pcapng
+*.ova
+*.iso
+
